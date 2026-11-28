@@ -1,0 +1,21 @@
+# Template from METHOD.md step 4. Copyright 2026 Pauhu Ltd, Apache-2.0.
+speed_limit:
+  value:
+  safety_function:
+  validation_record:
+force_limit:
+  value:
+  safety_function:
+  validation_record:
+distance_limit:
+  value:
+  safety_function:
+  validation_record:
+zone_limit:
+  value:
+  safety_function:
+  validation_record:
+stop_condition:
+  value:
+  safety_function:
+  validation_record:

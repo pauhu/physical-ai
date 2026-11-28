@@ -15,6 +15,24 @@ This repository is a base pack: the open method in [METHOD.md](METHOD.md), plus 
 
 [METHOD.md](METHOD.md) is a step-by-step method you can run with your own tools, with checkable acceptance criteria and what each check does and does not prove.
 
+## Utensils
+
+Empty templates and checks for the files the method names. Every check exits 0 on pass and 1 on fail with one reason line. The checks read text and records only. They do not prove a machine safe; a qualified person and validation in the real installation do.
+
+- `rules/must.md`, `rules/may.md`, `rules/must-not.md`: one rule per line with id, text, source and status (template line only).
+- `risk-assessment.md`: each hazard with its protective measure, safe state, standard clause, validation evidence and signature.
+- `limits.yaml`: the hard limit keys for the safety functions, with values left empty until a validated record exists.
+- `stages.md`: stages in order, each with an exit criterion and a signed exit.
+- `tests/`: checker, safety function and stop chain results (`tests/TEMPLATE.md`).
+- `logs/actions.tsv`: the action and stop log (header only).
+- `checks/check-rules.sh`: fails a rule with a bad id, no text, a repeated id, or an enforced rule with no source.
+- `checks/check-limits.sh`: fails a limit value with no safety function or validation record.
+- `checks/check-risk-assessment.sh`: fails a hazard with a blank field or no signed, dated entry.
+- `checks/check-stages.sh`: fails a stage with no exit criterion, or a stage that follows an unsigned one.
+- `checks/check-tests.sh`: fails a validation record with no kind, result or date, or a safety test not run in the installation.
+- `checks/check-actions-log.sh`: fails a log line with a bad UTC time, unknown event or blank action id.
+- `.github/workflows/checks.yml`: runs every script in `checks/` on push.
+
 ## The Pauhu Menu
 
 This repository is one item on [the Pauhu Menu](https://github.com/pauhu), which lists every Pauhu repository and the developer key terms in one place.
