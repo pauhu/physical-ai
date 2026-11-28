@@ -69,9 +69,9 @@ Accept when:
 - a test with an action no rule allows is refused and logged;
 - a test with the checker turned off is stopped by the safety functions in step 4, not run.
 
-## 6. Choose the stop architecture and validate it in place
+## 6. Choose the stop design and validate it in place
 
-The stop architecture is chosen by the risk assessment in step 3, not by convenience. It sets the stop category the
+The stop design is chosen by the risk assessment in step 3, not by convenience. It sets the stop category the
 applicable standard requires, which stops work independently of the agent, the network and the checker, and what the
 machine does after it stops. Reset is done by a person at the machine. The machine does not restart on its own when power
 or communication returns. Validate the whole chain in the real installation: the stop device, its wiring, the safety
@@ -79,7 +79,7 @@ function and the reset. A bench test alone proves nothing about the installation
 
 Accept when:
 
-- the stop architecture, its stop category and its safe-stop behaviour are written in the risk assessment;
+- the stop design, its stop category and its safe-stop behaviour are written in the risk assessment;
 - the whole stop chain, including reset behaviour, was validated in the real installation on a fixed schedule, with the
   result, the date and the tester recorded;
 - a missed validation on the schedule is shown in the summary.
