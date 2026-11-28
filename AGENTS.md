@@ -4,7 +4,7 @@ Instructions for AI agents, coding assistants and automated readers of this repo
 
 ## What This Repository Is
 
-Physical AI method: civilian robot safety rules, risk assessment and checks before each action. It contains a method and connection files only. Nothing here produces a result on its own.
+Physical AI method: civilian robot risk assessment and pre-action safety checks; checks alone do not make a robot safe. It contains a method and connection files only. Nothing here produces a result on its own.
 
 ## Access
 

@@ -1,6 +1,6 @@
 # Pauhu Physical AI
 
-> Physical AI method: civilian robot safety rules, risk assessment and checks before each action. Reading is free; backend access requires a free Pauhu developer key.
+> Physical AI method: civilian robot risk assessment and pre-action safety checks; checks alone do not make a robot safe. Reading is free; backend access requires a free Pauhu developer key.
 
 - [Developer key](https://api.pauhu.ai/v1/dev/github/start): sign in with GitHub; free, 90 days, 50 requests a day, at most 5 a minute
 - [METHOD.md](METHOD.md): the open method

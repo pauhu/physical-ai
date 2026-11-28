@@ -1,6 +1,6 @@
 # Pauhu Physical AI
 
-Physical AI method: civilian robot safety rules, risk assessment and checks before each action. Free developer key via GitHub.
+Physical AI method: civilian robot risk assessment and pre-action safety checks; checks alone do not make a robot safe. Free developer key via GitHub.
 
 This repository is a base pack: the open method in [METHOD.md](METHOD.md), plus everything an AI coding assistant needs to connect to the Pauhu demo backend over MCP. Fork it and build your own expansion pack.
 
@@ -25,6 +25,6 @@ Fork this base pack and add your own tools; see [EXTENDING.md](EXTENDING.md). Ke
 
 ## Licence
 
-Code and configuration: Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). The method text in METHOD.md: CC BY 4.0, with credit to Pauhu Ltd.
+METHOD.md is licensed under CC BY 4.0, with credit to Pauhu Ltd. Every other file in this repository, including code, configuration, README.md, AGENTS.md and llms.txt, is licensed under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)).
 
 Copyright © 2026 Pauhu Ltd. Written and maintained by Pauhu Ltd.
