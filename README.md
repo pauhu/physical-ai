@@ -17,7 +17,7 @@ This repository is a base pack: the open method in [METHOD.md](METHOD.md), plus 
 
 ## Utensils
 
-Empty templates and checks for the files the method names. Every check exits 0 on pass and 1 on fail with one reason line. The checks read text and records only. They do not prove a machine safe; a qualified person and validation in the real installation do.
+Empty templates and checks for the files the method names. Each check exits 0 when the records it reads are well formed and 1 otherwise. A check proves record format and links, not that the method is complete. The checks read text and records only. They do not prove a machine safe; a qualified person and validation in the real installation do.
 
 - `rules/must.md`, `rules/may.md`, `rules/must-not.md`: one rule per line with id, text, source and status (template line only).
 - `risk-assessment.md`: each hazard with its protective measure, safe state, standard clause, validation evidence and signature.
@@ -28,6 +28,7 @@ Empty templates and checks for the files the method names. Every check exits 0 o
 - `checks/check-rules.sh`: fails a rule with a bad id, no text, a repeated id, or an enforced rule with no source.
 - `checks/check-limits.sh`: fails a limit value with no safety function or validation record.
 - `checks/check-risk-assessment.sh`: fails a hazard with a blank field or no signed, dated entry.
+- `checks/check-tests.sh`: default mode fails a test record with a bad kind, result (must be `pass` or `fail`) or date, or a safety or stop-chain test not run in the installation; a recorded `fail` is accepted as a well-formed record. `checks/check-tests.sh --release` also fails any record whose result is `fail`, so it is the mode to run before a release.
 - `checks/check-stages.sh`: fails a stage with no exit criterion, or a stage that follows an unsigned one.
 - `checks/check-tests.sh`: fails a validation record with no kind, result or date, or a safety test not run in the installation.
 - `checks/check-actions-log.sh`: fails a log line with a bad UTC time, unknown event or blank action id.
